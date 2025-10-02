@@ -57,11 +57,6 @@ nav {
   padding: 40px 0;
 }
 
-.herocontent {
-  max-width: 800px;
-  margin: 0 auto;
-}
-
 .myimg {
   width: 300px;
   height: 300px;
@@ -154,3 +149,4 @@ p {
 .footer p {
   font-size: 16px;
 }
+
