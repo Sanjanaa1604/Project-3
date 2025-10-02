@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  background-color: #f2f2f3;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+  color: inherit ;
+}
+
+
+nav {
+  background-color: #004e89;
+  padding: 16px 32px;
+}
+
+.navcontainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navlinks {
+  list-style-type: none;
+  display: flex;
+}
+
+.navlinks li {
+  margin: 0 15px;
+  transition: transform 0.3s ease;
+}
+
+.navlinks li:hover {
+  transform: scale(1.1);
+  
+}
+
+.navlinks a {
+  color: white;
+  font-size: 24px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+
+.picture {
+  background-color: #0063a8;
+  color: white;
+  text-align: center;
+  padding: 40px 0;
+}
+
+.herocontent {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.myimg {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease;
+}
+
+.myimg:hover {
+  transform: scale(1.1);
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 25px;
+}
+
+
+.aboutsection {
+  padding: 48px 32px;
+  background-color: white;
+  text-align: center;
+}
+
+.aboutsection h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+
+.skillssection {
+  padding: 48px 32px;
+  background-color: #e8f1fd;
+  text-align: center;
+}
+
+.skillssection h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.skillscontainer {
+  display: flex;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.skillscolumn {
+  width: 48%;
+}
+
+.skillscolumn h3 {
+  font-size: 29px;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.skillslist {
+  list-style-type: none;
+}
+
+.skillslist li {
+  font-size: 19px;
+  padding: 10px;
+  margin: 5px 0;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.skillslist li:hover {
+  transform: translateX(10px);
+  background-color: #0077cc;
+  color: white;
+}
+
+
+.footer {
+  background-color: #004e89;
+  color: white;
+  text-align: center;
+  padding: 32px;
+}
+
+.footer p {
+  font-size: 16px;
+}
